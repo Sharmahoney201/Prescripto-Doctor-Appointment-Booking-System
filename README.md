@@ -157,8 +157,8 @@ JWT_SECRET=<your_long_random_secret>
 CLOUDINARY_NAME=<your_cloud_name>
 CLOUDINARY_API_KEY=<your_api_key>
 CLOUDINARY_API_SECRET=<your_api_secret>
-ADMIN_EMAIL=admin@prescripto.com
-ADMIN_PASSWORD=Admin@12345
+ADMIN_EMAIL=
+ADMIN_PASSWORD=
 ```
 
 Start the backend:
