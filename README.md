@@ -1,299 +1,497 @@
 # 🏥 Prescripto — Doctor Appointment Booking System
 
-> **MCA 4th Semester Final Project**
-> Centre for Development of Advanced Computing (CDAC), Noida
+**A Full-Stack MERN Application | MCA 4th Semester Final Year Project | CDAC Noida**
 
-[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
-[![Backend](https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-green)]()
-[![Frontend](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-blue)]()
-[![Database](https://img.shields.io/badge/Database-MongoDB%20Atlas-brightgreen)]()
-[![Styling](https://img.shields.io/badge/Styling-Tailwind%20CSS-38bdf8)]()
-[![Deployment](https://img.shields.io/badge/Deployed-Render%20%2B%20Vercel-black)]()
+[![Live Patient Portal](https://img.shields.io/badge/Patient%20Portal-Live-success?style=for-the-badge&logo=vercel)](https://prescripto-doctor-appointment-booking-system-i433eop90.vercel.app)
+[![Live Admin Portal](https://img.shields.io/badge/Admin%20Portal-Live-blue?style=for-the-badge&logo=vercel)](https://prescripto-admin-one-self.vercel.app)
+[![Backend API](https://img.shields.io/badge/Backend%20API-Live-orange?style=for-the-badge&logo=render)](https://prescripto-backend-dfws.onrender.com)
 
 ---
 
-## 👨‍👩‍👧‍👦 Team
+## 🌐 Live Application
 
-| Name | Role |
-|------|------|
-| **Honey Sharma** | Full Stack Developer — Backend, API, Deployment |
-| Team Member 2 | Role |
-| Team Member 3 | Role |
-| Team Member 4 | Role |
-| Team Member 5 | Role |
+| Application | Platform | Live URL |
+|---|---|---|
+| Patient Portal | Vercel | [Open Patient Portal](https://prescripto-doctor-appointment-booking-system-i433eop90.vercel.app) |
+| Admin & Doctor Portal | Vercel | [Open Admin Portal](https://prescripto-admin-one-self.vercel.app) |
+| Backend REST API | Render | [Open Backend API](https://prescripto-backend-dfws.onrender.com) |
+| Database | MongoDB Atlas | Cloud Hosted |
 
-> **Institution:** CDAC Noida | **Programme:** Master of Computer Applications (MCA) | **Semester:** 4th
+> **Note:** The backend is hosted on Render's free tier. It may take approximately 30 seconds to respond to the first request after a period of inactivity.
 
 ---
 
 ## 📌 Project Overview
 
-**Prescripto** is a full-stack Doctor Appointment Booking System developed as our MCA 4th semester capstone project. Built on the **MERN Stack** (MongoDB, Express.js, React.js, Node.js), the platform digitises the medical appointment process by connecting patients with doctors through an intuitive, secure, and role-based web application.
+**Prescripto** is a full-stack Doctor Appointment Booking System developed as an MCA 4th Semester Capstone Project at the Centre for Development of Advanced Computing (CDAC), Noida.
 
-The system supports three distinct user roles — **Patient**, **Doctor**, and **Admin** — each with their own authenticated dashboard and feature set. The backend exposes a RESTful API secured with JWT, handles image uploads via Cloudinary, and manages appointment scheduling with MongoDB Atlas. The frontend delivers a fast, responsive experience built with React (Vite) and Tailwind CSS.
+Built using the MERN Stack (MongoDB, Express.js, React.js, and Node.js), Prescripto digitises the traditional doctor appointment process by providing a centralized platform that connects patients with doctors through an intuitive, secure, and responsive web application.
+
+The system provides three dedicated user roles — **Patient, Doctor, and Admin** — each with an independent authentication flow and role-based dashboard.
+
+The backend exposes RESTful APIs secured with JWT authentication, manages appointment scheduling through MongoDB Atlas, and handles image uploads using Cloudinary. The frontend applications are built with React 19 and Vite, delivering a modern and responsive user experience.
+
+### 🎯 Project Objectives
+
+- Digitise the doctor appointment booking process.
+- Provide patients with easy access to doctors across different specialities.
+- Enable doctors to manage appointments and professional profiles.
+- Provide administrators with centralized control over doctors and appointments.
+- Implement secure authentication and role-based authorization.
+- Build a scalable, cloud-hosted healthcare appointment platform.
 
 ---
 
 ## 🚀 Key Features
 
-### 👤 Patient
-- Register and log in securely with JWT authentication
-- Browse doctors by speciality (General Physician, Gynecologist, Dermatologist, Pediatrician, Neurologist, Gastroenterologist)
-- Book, view, and cancel appointments
-- Update profile with photo upload
-- Online payment support
+### 👤 Patient Portal
 
-### 🩺 Doctor
-- Secure login with role-based dashboard
-- View, complete, and cancel appointments
-- Update professional profile and availability status
-- Personal dashboard with earnings, patient count, and appointment metrics
+- Patient registration and secure login.
+- JWT-based authentication.
+- Browse and search doctors.
+- Filter doctors by speciality:
+  - General Physician
+  - Gynecologist
+  - Dermatologist
+  - Pediatrician
+  - Neurologist
+  - Gastroenterologist
+- Book doctor appointments.
+- View appointment history.
+- Cancel appointments.
+- Update personal profile.
+- Upload profile photographs.
+- Online payment support.
 
-### 🛠️ Admin
-- Add new doctors with image upload to Cloudinary
-- View and manage all registered doctors
-- Toggle doctor availability
-- View all appointments across the platform
-- System-wide analytics dashboard
+### 🩺 Doctor Portal
 
-### 🔐 Security
-- JWT authentication for all three roles
-- bcrypt password hashing
-- Role-based middleware protecting every route
-- CORS configured per environment
+- Secure doctor authentication.
+- Dedicated doctor dashboard.
+- View assigned appointments.
+- Complete appointments.
+- Cancel appointments.
+- Update professional information.
+- Manage availability status.
+- View earnings and appointment statistics.
+- Monitor patient counts.
+
+### 🛠️ Admin Portal
+
+- Secure administrator login.
+- Admin dashboard with system-wide analytics.
+- Add new doctors.
+- Upload doctor profile images through Cloudinary.
+- View all registered doctors.
+- Manage doctor availability.
+- View all appointments across the platform.
+- Cancel appointments.
+- Monitor overall platform activity.
+
+### 🔐 Security Features
+
+- JWT-based authentication.
+- Password hashing using bcrypt.
+- Role-based access control.
+- Separate authentication middleware for Patient, Doctor, and Admin.
+- Protected REST API endpoints.
+- Environment-based CORS configuration.
+- Secure environment variable management.
+
+---
+
+## 🛠️ Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React 19, Vite |
+| Styling | Tailwind CSS |
+| Routing | React Router v7 |
+| HTTP Client | Axios |
+| Notifications | React Toastify |
+| Backend | Node.js, Express.js 5 |
+| Database | MongoDB Atlas |
+| ODM | Mongoose |
+| Authentication | JWT, bcrypt |
+| File Upload | Multer |
+| Image Storage | Cloudinary |
+| Deployment | Vercel, Render |
+| Version Control | Git, GitHub |
 
 ---
 
 ## 📁 Project Structure
 
-```
+```text
 Prescripto/
-├── backend/                        # Node.js + Express API
-│   ├── assets/                     # Doctor seed images (doc1.png … doc15.png)
+│
+├── backend/
+│   ├── assets/
+│   │   └── doc1.png ... doc15.png
+│   │
 │   ├── config/
-│   │   ├── Autoseed.js             # Auto-seeds doctors on first server start
-│   │   ├── cloudinary.js           # Cloudinary configuration
-│   │   └── mongodb.js              # MongoDB connection
+│   │   ├── Autoseed.js
+│   │   ├── cloudinary.js
+│   │   └── mongodb.js
+│   │
 │   ├── controllers/
 │   │   ├── adminController.js
 │   │   ├── doctorController.js
 │   │   └── userController.js
+│   │
 │   ├── middlewares/
 │   │   ├── authAdmin.js
 │   │   ├── authDoctor.js
 │   │   ├── authUser.js
-│   │   └── multer.js               # Memory storage for Cloudinary streaming
+│   │   └── multer.js
+│   │
 │   ├── models/
 │   │   ├── appointmentModel.js
 │   │   ├── doctorModel.js
 │   │   └── userModel.js
+│   │
 │   ├── routes/
 │   │   ├── adminRoute.js
 │   │   ├── doctorRoute.js
 │   │   └── userRoute.js
+│   │
 │   ├── server.js
 │   └── package.json
 │
-├── frontend/                       # Patient-facing React app (Vite)
+├── frontend/
 │   ├── src/
 │   │   ├── assets/
-│   │   ├── components/             # Banner, Hero, Navbar, DoctorCard, etc.
-│   │   ├── context/                # AppContext (global state)
-│   │   └── pages/                  # Home, Doctors, Appointment, Profile, etc.
+│   │   ├── components/
+│   │   ├── context/
+│   │   └── pages/
+│   │
 │   ├── vercel.json
 │   └── package.json
 │
-└── admin-portal/                   # Admin + Doctor React app (Vite)
-    ├── src/
-    │   ├── components/             # Navbar, Sidebar, DoctorCard
-    │   ├── context/                # AdminContext, DoctorContext, AppContext
-    │   └── pages/
-    │       ├── admin/              # Dashboard, AddDoctor, DoctorsList, Appointments
-    │       ├── doctor/             # DoctorDashboard, DoctorAppointments, DoctorProfile
-    │       └── auth/               # Login, NotFound, NotAuthorized
-    ├── vercel.json
-    └── package.json
+├── admin-portal/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── context/
+│   │   └── pages/
+│   │       ├── admin/
+│   │       ├── doctor/
+│   │       └── auth/
+│   │
+│   ├── vercel.json
+│   └── package.json
+│
+└── README.md
 ```
 
 ---
 
-## 🛠️ Tech Stack
-
-| Layer | Technology |
-|-------|-----------|
-| Frontend | React 19, Vite, Tailwind CSS, Axios, React Router v7, React Toastify |
-| Backend | Node.js, Express.js 5 |
-| Database | MongoDB Atlas, Mongoose |
-| Auth | JSON Web Tokens (JWT), bcrypt |
-| File Upload | Multer (memory storage), Cloudinary |
-| Deployment | Render (backend), Vercel (frontend + admin) |
-
----
-
-## 🔧 Local Setup
+## 🔧 Local Installation & Setup
 
 ### Prerequisites
-- Node.js v18+
+
+Make sure you have the following installed:
+
+- Node.js v18 or later
+- npm
 - MongoDB Atlas account
 - Cloudinary account
+- Git
 
-### 1. Clone the repository
+### 1. Clone the Repository
+
 ```bash
-git clone <repo-url>
-cd Prescripto
+git clone https://github.com/Sharmahoney201/Prescripto-Doctor-Appointment-Booking-System.git
+
+cd Prescripto-Doctor-Appointment-Booking-System
 ```
 
-### 2. Backend
+### 2. Backend Setup
+
 ```bash
 cd backend
+
 npm install
 ```
 
-Create `backend/.env`:
+Create a `.env` file inside the backend folder:
+
 ```env
 PORT=8000
-MONGODB_URI=mongodb+srv://<user>:<pass>@cluster.mongodb.net
-JWT_SECRET=<your_long_random_secret>
-CLOUDINARY_NAME=<your_cloud_name>
-CLOUDINARY_API_KEY=<your_api_key>
-CLOUDINARY_API_SECRET=<your_api_secret>
-ADMIN_EMAIL=
-ADMIN_PASSWORD=
+
+MONGODB_URI=your_mongodb_connection_string
+
+JWT_SECRET=your_long_random_secret
+
+CLOUDINARY_NAME=your_cloudinary_name
+CLOUDINARY_API_KEY=your_cloudinary_api_key
+CLOUDINARY_API_SECRET=your_cloudinary_api_secret
+
+ADMIN_EMAIL=your_admin_email
+ADMIN_PASSWORD=your_admin_password
+
+ALLOWED_ORIGINS=http://localhost:5173,http://localhost:5174
 ```
 
 Start the backend:
+
 ```bash
 npm run server
 ```
 
-> On first start, the server automatically seeds 15 doctors with real images into MongoDB via Cloudinary. Subsequent restarts skip seeding.
+Backend runs at:
 
-### 3. Frontend (Patient App)
+```text
+http://localhost:8000
+```
+
+The backend automatically seeds doctor records on initial startup if the doctors collection is empty.
+
+### 3. Patient Frontend Setup
+
+Open another terminal:
+
 ```bash
 cd frontend
+
 npm install
 ```
 
 Create `frontend/.env`:
+
 ```env
 VITE_BACKEND_URL=http://localhost:8000
 ```
 
+Start the frontend:
+
 ```bash
 npm run dev
-# Runs on http://localhost:5173
 ```
 
-### 4. Admin Portal
+Patient application:
+
+```text
+http://localhost:5173
+```
+
+### 4. Admin Portal Setup
+
+Open another terminal:
+
 ```bash
 cd admin-portal
+
 npm install
 ```
 
 Create `admin-portal/.env`:
+
 ```env
 VITE_BACKEND_URL=http://localhost:8000
 ```
 
+Start the admin portal:
+
 ```bash
 npm run dev
-# Runs on http://localhost:5174
+```
+
+Admin application:
+
+```text
+http://localhost:5174
 ```
 
 ---
 
-## 🌐 API Endpoints
+## 🌐 REST API Endpoints
 
-### User `/api/user`
+### Patient APIs
+
+Base URL: `/api/user`
+
 | Method | Endpoint | Description |
-|--------|----------|-------------|
-| POST | `/register` | Register new patient |
+|---|---|---|
+| POST | `/register` | Register patient |
 | POST | `/login` | Patient login |
-| GET | `/get-profile` | Get profile (auth) |
-| POST | `/update-profile` | Update profile + photo (auth) |
-| POST | `/book-appointment` | Book appointment (auth) |
-| GET | `/appointments` | List appointments (auth) |
-| POST | `/cancel-appointment` | Cancel appointment (auth) |
-| POST | `/make-payment` | Make payment (auth) |
+| GET | `/get-profile` | Get patient profile |
+| POST | `/update-profile` | Update profile and photo |
+| POST | `/book-appointment` | Book appointment |
+| GET | `/appointments` | Get patient appointments |
+| POST | `/cancel-appointment` | Cancel appointment |
+| POST | `/make-payment` | Process payment |
 
-### Doctor `/api/doctor`
+### Doctor APIs
+
+Base URL: `/api/doctor`
+
 | Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/list` | Public doctor list |
+|---|---|---|
+| GET | `/list` | Get doctor list |
 | POST | `/login` | Doctor login |
-| GET | `/appointments` | Own appointments (auth) |
-| POST | `/complete-appointment` | Mark complete (auth) |
-| POST | `/cancel-appointment` | Cancel (auth) |
-| GET | `/dashboard` | Dashboard metrics (auth) |
-| GET | `/profile` | Get profile (auth) |
-| POST | `/update-profile` | Update profile (auth) |
+| GET | `/appointments` | Get doctor's appointments |
+| POST | `/complete-appointment` | Complete appointment |
+| POST | `/cancel-appointment` | Cancel appointment |
+| GET | `/dashboard` | Get dashboard metrics |
+| GET | `/profile` | Get doctor profile |
+| POST | `/update-profile` | Update doctor profile |
 
-### Admin `/api/admin`
+### Admin APIs
+
+Base URL: `/api/admin`
+
 | Method | Endpoint | Description |
-|--------|----------|-------------|
+|---|---|---|
 | POST | `/login` | Admin login |
-| POST | `/add-doctor` | Add doctor with image (auth) |
-| GET | `/all-doctors` | All doctors (auth) |
-| POST | `/change-availability` | Toggle availability (auth) |
-| GET | `/appointments` | All appointments (auth) |
-| POST | `/cancel-appointment` | Cancel any appointment (auth) |
-| GET | `/dashboard` | System dashboard (auth) |
+| POST | `/add-doctor` | Add new doctor |
+| GET | `/all-doctors` | Get all doctors |
+| POST | `/change-availability` | Update doctor availability |
+| GET | `/appointments` | Get all appointments |
+| POST | `/cancel-appointment` | Cancel appointment |
+| GET | `/dashboard` | Get system dashboard |
 
 ---
 
-## 📦 Deployment
+## 📦 Production Deployment
 
-### Backend → Render
-- **Root Directory:** leave blank (deploy whole repo)
-- **Build Command:** `cd backend && npm install`
-- **Start Command:** `cd backend && node server.js`
-- Add all `.env` variables in Render's Environment dashboard
-- Add `ALLOWED_ORIGINS` with your Vercel URLs (comma-separated)
+Prescripto is deployed using Render, Vercel, and MongoDB Atlas.
 
-### Frontend → Vercel
-- **Root Directory:** `frontend`
-- **Environment Variable:** `VITE_BACKEND_URL=https://your-backend.onrender.com`
+### Backend Deployment — Render
 
-### Admin Portal → Vercel
-- **Root Directory:** `admin-portal`
-- **Environment Variable:** `VITE_BACKEND_URL=https://your-backend.onrender.com`
+| Configuration | Value |
+|---|---|
+| Platform | Render |
+| Build Command | `cd backend && npm install` |
+| Start Command | `cd backend && node server.js` |
+| Port | `8000` |
+| Database | MongoDB Atlas |
 
-> **Note:** Render's free tier sleeps after 15 minutes of inactivity. The first request after sleep takes ~30 seconds to respond.
+Production backend:
+
+https://prescripto-backend-dfws.onrender.com
+
+Required environment variables:
+
+```env
+PORT=8000
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+CLOUDINARY_NAME=your_cloudinary_name
+CLOUDINARY_API_KEY=your_cloudinary_api_key
+CLOUDINARY_API_SECRET=your_cloudinary_api_secret
+ADMIN_EMAIL=your_admin_email
+ADMIN_PASSWORD=your_admin_password
+
+ALLOWED_ORIGINS=https://prescripto-doctor-appointment-booking-system-i433eop90.vercel.app,https://prescripto-admin-one-self.vercel.app
+```
+
+### Patient Frontend Deployment — Vercel
+
+| Configuration | Value |
+|---|---|
+| Platform | Vercel |
+| Root Directory | `frontend` |
+| Framework | Vite |
+| Build Command | `npm run build` |
+| Output Directory | `dist` |
+
+Environment variable:
+
+```env
+VITE_BACKEND_URL=https://prescripto-backend-dfws.onrender.com
+```
+
+Live URL:
+
+https://prescripto-doctor-appointment-booking-system-i433eop90.vercel.app
+
+### Admin Portal Deployment — Vercel
+
+| Configuration | Value |
+|---|---|
+| Platform | Vercel |
+| Root Directory | `admin-portal` |
+| Framework | Vite |
+| Build Command | `npm run build` |
+| Output Directory | `dist` |
+
+Environment variable:
+
+```env
+VITE_BACKEND_URL=https://prescripto-backend-dfws.onrender.com
+```
+
+Live URL:
+
+https://prescripto-admin-one-self.vercel.app
 
 ---
 
-## 🔮 Future Improvements
+## 🔮 Future Enhancements
 
-- Email/SMS notifications for booking confirmations and reminders
-- Real payment gateway integration (Razorpay / Stripe)
-- Doctor availability calendar with time-slot management
-- Prescription and medical records management
-- Advanced admin analytics with charts
-- Pagination and search/filter for large datasets
-- Mobile app (React Native)
+- Email and SMS notifications for booking confirmations.
+- Appointment reminders.
+- Full Razorpay or Stripe payment gateway integration.
+- Advanced doctor availability calendar.
+- Time-slot-based appointment scheduling.
+- Prescription management.
+- Patient medical records.
+- Advanced analytics and reporting.
+- Pagination and advanced search filters.
+- React Native mobile application.
 
 ---
 
-## 🎓 Academic Details
+## 🎓 Academic Information
 
-| Field | Detail |
-|-------|--------|
+| Field | Details |
+|---|---|
 | Institution | Centre for Development of Advanced Computing (CDAC), Noida |
 | Programme | Master of Computer Applications (MCA) |
 | Semester | 4th Semester |
 | Project Type | Final Year Capstone Project |
 | Academic Year | 2025–2026 |
+| Project Name | Prescripto — Doctor Appointment Booking System |
+
+---
+
+## 👨‍👩‍👧‍👦 Project Team
+
+| Name | Role |
+|---|---|
+| Honey Sharma | Full Stack Developer — Backend, API & Deployment |
+| Team Member 2 | To be updated |
+| Team Member 3 | To be updated |
+| Team Member 4 | To be updated |
+| Team Member 5 | To be updated |
 
 ---
 
 ## 🙏 Acknowledgments
 
-- **MongoDB Atlas** for cloud database hosting
-- **Cloudinary** for seamless image storage and CDN delivery
-- **Render & Vercel** for free-tier deployment infrastructure
-- The open-source MERN community for documentation and resources
-- Our faculty at CDAC Noida for guidance and support throughout the project
+We would like to express our gratitude to:
+
+- **CDAC Noida** for providing the academic platform and guidance.
+- **MongoDB Atlas** for cloud database hosting.
+- **Cloudinary** for image storage and CDN delivery.
+- **Render** for backend deployment.
+- **Vercel** for frontend hosting.
+- The open-source MERN community for its documentation and resources.
+- Our faculty members for their valuable guidance and support.
 
 ---
 
-> Made with ❤️ by Team Prescripto — CDAC Noida MCA Batch 2025–26
+## 📜 License
+
+This project is licensed under the **ISC License**.
+
+---
+
+<div align="center">
+
+### Made with ❤️ by Team Prescripto
+
+**CDAC Noida | MCA Batch 2025–26**
+
+[Patient Portal](https://prescripto-doctor-appointment-booking-system-i433eop90.vercel.app) · [Admin Portal](https://prescripto-admin-one-self.vercel.app) · [Backend API](https://prescripto-backend-dfws.onrender.com)
+
+</div>
